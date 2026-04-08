@@ -10,14 +10,32 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
 </head>
 <body>
+
+  <!-- Loading Screen -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-ring"></div>
+      <span class="loader-text">加载中</span>
+    </div>
+  </div>
+
+  <!-- Scroll Progress Bar -->
+  <div class="progress-bar" id="progress-bar"></div>
+
+  <!-- Cursor Glow -->
+  <div class="cursor-glow" id="cursor-glow"></div>
+
   <!-- Navigation -->
   <nav class="navbar" id="navbar">
     <div class="nav-container">
       <a href="#home" class="nav-logo">Portfolio</a>
       <ul class="nav-links" id="nav-links">
         <li><a href="#about">关于我</a></li>
+        <li><a href="#experience">经历</a></li>
         <li><a href="#skills">技能</a></li>
+        <li><a href="#services">服务</a></li>
         <li><a href="#projects">项目</a></li>
+        <li><a href="#testimonials">评价</a></li>
         <li><a href="#contact">联系</a></li>
       </ul>
       <button class="hamburger" id="hamburger" aria-label="菜单">
@@ -28,10 +46,13 @@
 
   <!-- Hero -->
   <section class="hero" id="home">
+    <canvas class="hero-canvas" id="hero-canvas"></canvas>
     <div class="hero-content">
       <p class="hero-greeting">你好，我是</p>
       <h1 class="hero-name">张明远</h1>
-      <h2 class="hero-title">全栈开发工程师</h2>
+      <h2 class="hero-title">
+        <span class="typed-text" id="typed-text"></span><span class="cursor-blink">|</span>
+      </h2>
       <p class="hero-description">
         专注于构建高性能、用户友好的 Web 应用。<br />
         热衷于将创意转化为优雅的数字产品。
@@ -104,6 +125,74 @@
             <div class="info-icon">📧</div>
             <h3>联系方式</h3>
             <p>hello@example.com</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience / Timeline -->
+  <section class="experience" id="experience">
+    <div class="container">
+      <h2 class="section-title">工作经历</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2023 — 至今</div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <h3>高级前端工程师</h3>
+              <span class="timeline-company">某互联网科技公司 · 上海</span>
+            </div>
+            <p>主导多个核心产品的前端架构设计，带领 6 人团队推进微前端改造，将页面首屏加载时间降低 40%。负责制定前端开发规范与 CI/CD 流程优化。</p>
+            <div class="timeline-tags">
+              <span>React</span><span>TypeScript</span><span>Webpack</span><span>微前端</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2021 — 2023</div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <h3>全栈开发工程师</h3>
+              <span class="timeline-company">某创业公司 · 北京</span>
+            </div>
+            <p>独立负责 SaaS 产品从 0 到 1 的研发，完成前后端全链路开发。产品上线后获得天使轮融资，月活用户增长至 2 万+。</p>
+            <div class="timeline-tags">
+              <span>Next.js</span><span>Node.js</span><span>PostgreSQL</span><span>Docker</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2020 — 2021</div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <h3>前端开发工程师</h3>
+              <span class="timeline-company">某电商平台 · 杭州</span>
+            </div>
+            <p>参与电商核心交易链路的前端开发，负责购物车、结算等关键页面的性能优化，双十一期间页面稳定支撑千万级 PV。</p>
+            <div class="timeline-tags">
+              <span>Vue.js</span><span>Vuex</span><span>Element UI</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2019 — 2020</div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <h3>前端实习工程师</h3>
+              <span class="timeline-company">某互联网公司 · 上海</span>
+            </div>
+            <p>完成多个内部管理系统的开发与维护，参与组件库建设，为团队沉淀通用 UI 组件 20+。</p>
+            <div class="timeline-tags">
+              <span>React</span><span>Ant Design</span><span>Less</span>
+            </div>
           </div>
         </div>
       </div>
@@ -193,6 +282,70 @@
         <span class="tag">Figma</span>
         <span class="tag">Linux</span>
         <span class="tag">Nginx</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="services" id="services">
+    <div class="container">
+      <h2 class="section-title">提供服务</h2>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon-wrap">
+            <div class="service-icon">🖥️</div>
+          </div>
+          <h3>Web 应用开发</h3>
+          <p>从概念到上线，提供完整的 Web 应用开发服务，涵盖需求分析、UI 设计、前后端开发及部署运维。</p>
+          <ul class="service-list">
+            <li>响应式界面设计</li>
+            <li>RESTful / GraphQL API</li>
+            <li>数据库设计与优化</li>
+            <li>云端部署与 CI/CD</li>
+          </ul>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon-wrap">
+            <div class="service-icon">⚡</div>
+          </div>
+          <h3>性能优化</h3>
+          <p>针对现有系统进行全面性能诊断，通过代码优化、缓存策略、架构调整等手段大幅提升产品性能。</p>
+          <ul class="service-list">
+            <li>前端性能分析与优化</li>
+            <li>数据库查询优化</li>
+            <li>CDN 与缓存策略</li>
+            <li>Core Web Vitals 提升</li>
+          </ul>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon-wrap">
+            <div class="service-icon">🔌</div>
+          </div>
+          <h3>API 开发与集成</h3>
+          <p>设计并实现高可用的 API 服务，以及将第三方服务（支付、地图、AI 等）无缝集成进您的产品。</p>
+          <ul class="service-list">
+            <li>RESTful API 设计</li>
+            <li>第三方服务集成</li>
+            <li>WebSocket 实时通信</li>
+            <li>API 文档编写</li>
+          </ul>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon-wrap">
+            <div class="service-icon">🧩</div>
+          </div>
+          <h3>技术顾问</h3>
+          <p>为初创团队和企业提供技术选型、架构设计、代码审查及技术路线规划等顾问服务。</p>
+          <ul class="service-list">
+            <li>技术选型建议</li>
+            <li>架构设计审查</li>
+            <li>代码质量评估</li>
+            <li>团队技术培训</li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>
@@ -294,6 +447,86 @@
     </div>
   </section>
 
+  <!-- Testimonials -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <h2 class="section-title">客户评价</h2>
+      <div class="testimonials-carousel">
+        <div class="testimonials-track" id="testimonials-track">
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <div class="testimonial-stars">★★★★★</div>
+              <p class="testimonial-text">
+                "张明远出色地完成了我们平台的全面重构，不仅按时交付，还主动提出了许多改进建议。代码质量非常高，后续维护也非常方便。强烈推荐！"
+              </p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar">陈</div>
+                <div>
+                  <strong>陈志远</strong>
+                  <span>某 SaaS 公司 CTO</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <div class="testimonial-stars">★★★★★</div>
+              <p class="testimonial-text">
+                "我们的 App 性能问题困扰了很久，明远用两周时间把首屏加载从 8 秒优化到 1.5 秒，用户留存率提升了 25%。非常专业！"
+              </p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar">林</div>
+                <div>
+                  <strong>林晓华</strong>
+                  <span>某电商平台产品总监</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <div class="testimonial-stars">★★★★★</div>
+              <p class="testimonial-text">
+                "合作过最靠谱的工程师之一。沟通效率高，技术能力强，能将复杂需求快速转化为实际产品。我们的 MVP 只用了 6 周就上线了。"
+              </p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar">王</div>
+                <div>
+                  <strong>王思宇</strong>
+                  <span>创业公司联合创始人</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <div class="testimonial-stars">★★★★★</div>
+              <p class="testimonial-text">
+                "明远不只是一个开发者，更像是一个产品合伙人。他对业务的理解让他能主动识别技术之外的问题，给团队带来了巨大价值。"
+              </p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar">赵</div>
+                <div>
+                  <strong>赵敏捷</strong>
+                  <span>互联网公司技术负责人</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonials-nav">
+          <button class="testi-btn" id="testi-prev" aria-label="上一条">&#8592;</button>
+          <div class="testi-dots" id="testi-dots"></div>
+          <button class="testi-btn" id="testi-next" aria-label="下一条">&#8594;</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- Contact -->
   <section class="contact" id="contact">
     <div class="container">
@@ -367,6 +600,9 @@
       </div>
     </div>
   </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="back-to-top" aria-label="回到顶部">↑</button>
 
   <script src="script.js"></script>
 </body>
