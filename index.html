@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>作品集 | Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">Portfolio</a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">关于我</a></li>
+        <li><a href="#skills">技能</a></li>
+        <li><a href="#projects">项目</a></li>
+        <li><a href="#contact">联系</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <p class="hero-greeting">你好，我是</p>
+      <h1 class="hero-name">张明远</h1>
+      <h2 class="hero-title">全栈开发工程师</h2>
+      <p class="hero-description">
+        专注于构建高性能、用户友好的 Web 应用。<br />
+        热衷于将创意转化为优雅的数字产品。
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">查看项目</a>
+        <a href="#contact" class="btn btn-outline">联系我</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="avatar-ring">
+        <div class="avatar">ZM</div>
+      </div>
+      <div class="floating-badge badge-1">React</div>
+      <div class="floating-badge badge-2">Node.js</div>
+      <div class="floating-badge badge-3">TypeScript</div>
+    </div>
+    <div class="scroll-hint">
+      <span>向下滚动</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about">
+    <div class="container">
+      <h2 class="section-title">关于我</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            我是一名拥有 <strong>5 年经验</strong>的全栈开发工程师，专注于构建现代化的 Web 应用程序。
+            从前端界面到后端架构，我能够独立完成完整的产品开发周期。
+          </p>
+          <p>
+            我相信优秀的软件不仅要功能强大，还要具备出色的用户体验和可维护的代码质量。
+            我积极关注行业最新动态，持续学习新技术，并将最佳实践融入每一个项目中。
+          </p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-number">50+</span>
+              <span class="stat-label">完成项目</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">5+</span>
+              <span class="stat-label">年工作经验</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">30+</span>
+              <span class="stat-label">满意客户</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-cards">
+          <div class="info-card">
+            <div class="info-icon">🎓</div>
+            <h3>教育背景</h3>
+            <p>计算机科学与技术学士<br />某知名理工大学</p>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">💼</div>
+            <h3>当前职位</h3>
+            <p>高级前端工程师<br />某互联网科技公司</p>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">🌍</div>
+            <h3>所在地</h3>
+            <p>中国 · 上海</p>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">📧</div>
+            <h3>联系方式</h3>
+            <p>hello@example.com</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="skills" id="skills">
+    <div class="container">
+      <h2 class="section-title">技能栈</h2>
+      <div class="skills-categories">
+        <div class="skill-category">
+          <h3>前端开发</h3>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-header">
+                <span>React / Next.js</span>
+                <span>95%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header">
+                <span>TypeScript</span>
+                <span>90%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header">
+                <span>CSS / Tailwind</span>
+                <span>88%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header">
+                <span>Vue.js</span>
+                <span>80%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3>后端开发</h3>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-header">
+                <span>Node.js / Express</span>
+                <span>88%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header">
+                <span>Python / FastAPI</span>
+                <span>82%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header">
+                <span>PostgreSQL / MongoDB</span>
+                <span>85%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header">
+                <span>Docker / Kubernetes</span>
+                <span>75%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="tech-tags">
+        <span class="tag">Git</span>
+        <span class="tag">CI/CD</span>
+        <span class="tag">AWS</span>
+        <span class="tag">GraphQL</span>
+        <span class="tag">Redis</span>
+        <span class="tag">Webpack</span>
+        <span class="tag">Jest</span>
+        <span class="tag">Figma</span>
+        <span class="tag">Linux</span>
+        <span class="tag">Nginx</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="projects" id="projects">
+    <div class="container">
+      <h2 class="section-title">精选项目</h2>
+      <div class="projects-grid">
+        <div class="project-card featured">
+          <div class="project-image">
+            <div class="project-placeholder gradient-1">
+              <span>01</span>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">React</span>
+              <span class="project-tag">Node.js</span>
+              <span class="project-tag">PostgreSQL</span>
+            </div>
+            <h3>智能任务管理平台</h3>
+            <p>
+              一个功能完整的项目管理 SaaS 平台，支持团队协作、实时通知、数据可视化和 AI 辅助任务分配。
+              服务超过 5000 名用户，月活跃率达 78%。
+            </p>
+            <div class="project-links">
+              <a href="#" class="project-link">查看演示 →</a>
+              <a href="#" class="project-link secondary">源代码</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-image">
+            <div class="project-placeholder gradient-2">
+              <span>02</span>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">Next.js</span>
+              <span class="project-tag">TypeScript</span>
+            </div>
+            <h3>电商购物平台</h3>
+            <p>
+              现代化电商前端，集成支付宝 / 微信支付，支持 SSR 渲染，Lighthouse 评分 98。
+            </p>
+            <div class="project-links">
+              <a href="#" class="project-link">查看演示 →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-image">
+            <div class="project-placeholder gradient-3">
+              <span>03</span>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">Python</span>
+              <span class="project-tag">FastAPI</span>
+              <span class="project-tag">Redis</span>
+            </div>
+            <h3>实时数据分析 API</h3>
+            <p>
+              高性能数据处理 API，支持每秒 10K+ 请求，集成 WebSocket 实时推送，部署于 Kubernetes 集群。
+            </p>
+            <div class="project-links">
+              <a href="#" class="project-link">查看演示 →</a>
+              <a href="#" class="project-link secondary">源代码</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-image">
+            <div class="project-placeholder gradient-4">
+              <span>04</span>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">Vue.js</span>
+              <span class="project-tag">D3.js</span>
+            </div>
+            <h3>可视化数据看板</h3>
+            <p>
+              企业级数据可视化大屏，支持多数据源接入、自定义图表和拖拽布局，服务多家上市公司。
+            </p>
+            <div class="project-links">
+              <a href="#" class="project-link">查看演示 →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <h2 class="section-title">联系我</h2>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p class="contact-intro">
+            无论是项目合作、工作机会还是技术交流，我都很乐意与您沟通。
+            通常会在 24 小时内回复。
+          </p>
+          <div class="contact-methods">
+            <a href="mailto:hello@example.com" class="contact-method">
+              <div class="method-icon">✉️</div>
+              <div>
+                <strong>邮件</strong>
+                <p>hello@example.com</p>
+              </div>
+            </a>
+            <a href="#" class="contact-method">
+              <div class="method-icon">💬</div>
+              <div>
+                <strong>微信</strong>
+                <p>zhang_mingyuan</p>
+              </div>
+            </a>
+            <a href="#" class="contact-method">
+              <div class="method-icon">🐙</div>
+              <div>
+                <strong>GitHub</strong>
+                <p>github.com/zhang-mingyuan</p>
+              </div>
+            </a>
+          </div>
+        </div>
+        <form class="contact-form" id="contact-form">
+          <div class="form-group">
+            <label for="name">姓名</label>
+            <input type="text" id="name" name="name" placeholder="您的姓名" required />
+          </div>
+          <div class="form-group">
+            <label for="email">邮箱</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">主题</label>
+            <input type="text" id="subject" name="subject" placeholder="消息主题" />
+          </div>
+          <div class="form-group">
+            <label for="message">消息</label>
+            <textarea id="message" name="message" rows="5" placeholder="请输入您的消息..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">发送消息</button>
+          <p class="form-note" id="form-note"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <p class="footer-name">张明远</p>
+        <p class="footer-tagline">全栈开发工程师 · 构建有价值的数字产品</p>
+        <div class="footer-links">
+          <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="mailto:hello@example.com">邮件</a>
+        </div>
+        <p class="footer-copy">© 2026 张明远. 保留所有权利.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
